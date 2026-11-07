@@ -4,10 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preload" as="image" href="image/bg_hero.webp" fetchpriority="high">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.0/animate.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/shishirraven/animate-on-scroll@v1.2/animation_utility.css">
     <link rel="icon" type="image/x-icon" href="image/logo.png">
+    <noscript><style>[data-bg="image/bg_footer.webp"]{background-image:url(image/bg_footer.webp)}[data-bg="image/bg_wcu.webp"]{background-image:url(image/bg_wcu.webp)}[data-bg="image/bg_support.webp"]{background-image:url(image/bg_support.webp)}[data-bg="image/bg_price.webp"]{background-image:url(image/bg_price.webp)}</style></noscript>
     <title>Ninja Hive - The Hive for Developer Dojo Ninjas</title>
 </head>
 
@@ -17,7 +17,7 @@
         <nav class="navbar navbar-expand-xl">
             <div class="container-fluid ps-3">
                 <div class="logo-container">
-                    <a class="navbar-brand" href="#"><img src="image/logo.png" alt="" class="img-fluid"></a>
+                    <a class="navbar-brand" href="#"><img src="image/logo.png" alt="" class="img-fluid" width="447" height="127"></a>
                 </div>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
                     aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -82,12 +82,12 @@
     <main>
         <!-- Banner -->
         <div class="section position-relative bg-attach-cover"
-            style="background-image: url(image/bg_hero.png); margin-top: 2em;">
+            style="background-image: url(image/bg_hero.webp); margin-top: 2em;">
             <div class="floating-banner">
                 <div class="row row-cols-xl-2 row-cols-1">
                     <div class="col"></div>
                     <div class="col">
-                        <img src="image/img1.png" class="img-fluid" alt="">
+                        <img src="image/img1.webp" class="img-fluid" alt="" width="1000" height="1000">
                     </div>
                 </div>
             </div>
@@ -138,7 +138,7 @@
         </div>
 
 
-        <div class="section bg-attach-cover" style="background-image: url(image/bg_wcu.png);">
+        <div class="section bg-attach-cover" data-bg="image/bg_wcu.webp">
             <!-- Section Why Choose Us -->
             <div class="r-container" style="padding-bottom: 6em;">
                 <div class="d-flex flex-column gap-5">
@@ -198,7 +198,7 @@
                     <div class="col mb-3 scrollanimation animated fadeInLeft adr-7">
                         <div class="pe-5">
                             <img src="image/dummy-img-600x700.jpg" class="img-fluid rounded-4 w-100" style="aspect-ratio: 6/7;"
-                                alt="">
+                                alt="" loading="lazy" decoding="async" width="600" height="700">
                         </div>
                     </div>
                     <div class="col mb-3 scrollanimation animated fadeInRight adr-7">
@@ -273,7 +273,7 @@
                     <div class="row row-cols-xl-2 row-cols-1 scrollanimation animated fadeInLeft adr-7">
                         <div class="col col-xl-5 mb-3">
                             <img src="image/dummy-img-900x600.jpg" class="img-fluid rounded-4 h-100 object-fit-cover"
-                                style="aspect-ratio: 5/3;" alt="">
+                                style="aspect-ratio: 5/3;" alt="" loading="lazy" decoding="async" width="900" height="600">
                         </div>
                         <div class="col col-xl-7 mb-3">
                             <div class="card-service">
@@ -303,7 +303,7 @@
                     <div class="row row-cols-xl-2 row-cols-1 scrollanimation animated fadeInRight adr-7">
                         <div class="col col-xl-5 mb-3">
                             <img src="image/dummy-img-900x600.jpg" class="img-fluid rounded-4 h-100 object-fit-cover"
-                                style="aspect-ratio: 5/3;" alt="">
+                                style="aspect-ratio: 5/3;" alt="" loading="lazy" decoding="async" width="900" height="600">
                         </div>
                         <div class="col col-xl-7 mb-3">
                             <div class="card-service">
@@ -333,7 +333,7 @@
                     <div class="row row-cols-xl-2 row-cols-1 scrollanimation animated fadeInLeft adr-7">
                         <div class="col col-xl-5 mb-3">
                             <img src="image/dummy-img-900x600.jpg" class="img-fluid rounded-4 h-100 object-fit-cover"
-                                style="aspect-ratio: 5/3;" alt="">
+                                style="aspect-ratio: 5/3;" alt="" loading="lazy" decoding="async" width="900" height="600">
                         </div>
                         <div class="col col-xl-7 mb-3">
                             <div class="card-service">
@@ -369,7 +369,7 @@
             </div>
         </div>
 
-        <div class="section bg-attach-cover" style="background-image: url(image/bg_support.png);">
+        <div class="section bg-attach-cover" data-bg="image/bg_support.webp">
             <!-- Section Career Support -->
             <div class="r-container" style="padding-bottom: 6em;">
                 <div class="row row-cols-xl-3 row-cols-1">
@@ -826,7 +826,7 @@
                         </div>
                         <div class="col mb-3">
                             <img src="image/dummy-img-600x700.jpg" class="img-fluid h-100 rounded-4" style="transition: all 0.5s;"
-                                alt="">
+                                alt="" loading="lazy" decoding="async" width="600" height="700">
                         </div>
                     </div>
                 </div>
@@ -860,7 +860,7 @@
                                     </p>
                                     <div class="d-flex flex-xl-row flex-column gap-3 align-items-center">
                                         <div class="customer-item">
-                                            <img src="image/dummy-img-400x400.jpg" class="img-fluid" alt="">
+                                            <img src="image/dummy-img-400x400.jpg" class="img-fluid" alt="" loading="lazy" decoding="async" width="400" height="400">
                                         </div>
 
                                         <div class="vr"></div>
@@ -892,7 +892,7 @@
                                     </p>
                                     <div class="d-flex flex-xl-row flex-column gap-3 align-items-center">
                                         <div class="customer-item">
-                                            <img src="image/dummy-img-400x400.jpg" class="img-fluid" alt="">
+                                            <img src="image/dummy-img-400x400.jpg" class="img-fluid" alt="" loading="lazy" decoding="async" width="400" height="400">
                                         </div>
 
                                         <div class="vr"></div>
@@ -926,7 +926,7 @@
                                     </p>
                                     <div class="d-flex flex-xl-row flex-column gap-3 align-items-center">
                                         <div class="customer-item">
-                                            <img src="image/dummy-img-400x400.jpg" class="img-fluid" alt="">
+                                            <img src="image/dummy-img-400x400.jpg" class="img-fluid" alt="" loading="lazy" decoding="async" width="400" height="400">
                                         </div>
 
                                         <div class="vr"></div>
@@ -958,7 +958,7 @@
                                     </p>
                                     <div class="d-flex flex-xl-row flex-column gap-3 align-items-center">
                                         <div class="customer-item">
-                                            <img src="image/dummy-img-400x400.jpg" class="img-fluid" alt="">
+                                            <img src="image/dummy-img-400x400.jpg" class="img-fluid" alt="" loading="lazy" decoding="async" width="400" height="400">
                                         </div>
 
                                         <div class="vr"></div>
@@ -990,7 +990,7 @@
                                     </p>
                                     <div class="d-flex flex-xl-row flex-column gap-3 align-items-center">
                                         <div class="customer-item">
-                                            <img src="image/dummy-img-400x400.jpg" class="img-fluid" alt="">
+                                            <img src="image/dummy-img-400x400.jpg" class="img-fluid" alt="" loading="lazy" decoding="async" width="400" height="400">
                                         </div>
 
                                         <div class="vr"></div>
@@ -1022,7 +1022,7 @@
                                     </p>
                                     <div class="d-flex flex-xl-row flex-column gap-3 align-items-center">
                                         <div class="customer-item">
-                                            <img src="image/dummy-img-400x400.jpg" class="img-fluid" alt="">
+                                            <img src="image/dummy-img-400x400.jpg" class="img-fluid" alt="" loading="lazy" decoding="async" width="400" height="400">
                                         </div>
 
                                         <div class="vr"></div>
@@ -1063,7 +1063,7 @@
                     <div class="col mb-3">
                         <div class="card card-overlay gap-3">
                             <div class="card-image overflow-hidden rounded-4 position-relative">
-                                <img src="image/dummy-img-600x700.jpg" alt="" class="img-fluid w-100" style="aspect-ratio: 3/4;">
+                                <img src="image/dummy-img-600x700.jpg" alt="" class="img-fluid w-100" style="aspect-ratio: 3/4;" loading="lazy" decoding="async" width="600" height="700">
                                 <div class="card-body">
                                     <div class="d-flex flex-column gap-2 h-100 w-100 text-white justify-content-end">
                                         <div class="social-container p-3 w-max-content column mb-xl-0 mb-3"
@@ -1095,7 +1095,7 @@
                     <div class="col mb-3">
                         <div class="card card-overlay gap-3">
                             <div class="card-image overflow-hidden rounded-4 position-relative">
-                                <img src="image/dummy-img-600x700.jpg" alt="" class="img-fluid w-100" style="aspect-ratio: 3/4;">
+                                <img src="image/dummy-img-600x700.jpg" alt="" class="img-fluid w-100" style="aspect-ratio: 3/4;" loading="lazy" decoding="async" width="600" height="700">
                                 <div class="card-body">
                                     <div class="d-flex flex-column gap-2 h-100 w-100 text-white justify-content-end">
                                         <div class="social-container bg-accent-color-2 p-3 w-max-content column mb-xl-0 mb-3"
@@ -1127,7 +1127,7 @@
                     <div class="col mb-3">
                         <div class="card card-overlay gap-3">
                             <div class="card-image overflow-hidden rounded-4 position-relative">
-                                <img src="image/dummy-img-600x700.jpg" alt="" class="img-fluid w-100" style="aspect-ratio: 3/4;">
+                                <img src="image/dummy-img-600x700.jpg" alt="" class="img-fluid w-100" style="aspect-ratio: 3/4;" loading="lazy" decoding="async" width="600" height="700">
                                 <div class="card-body">
                                     <div class="d-flex flex-column gap-2 h-100 w-100 text-white justify-content-end">
                                         <div class="social-container bg-accent-color-2 p-3 w-max-content column mb-xl-0 mb-3"
@@ -1159,7 +1159,7 @@
                     <div class="col mb-3">
                         <div class="card card-overlay gap-3">
                             <div class="card-image overflow-hidden rounded-4 position-relative">
-                                <img src="image/dummy-img-600x700.jpg" alt="" class="img-fluid w-100" style="aspect-ratio: 3/4;">
+                                <img src="image/dummy-img-600x700.jpg" alt="" class="img-fluid w-100" style="aspect-ratio: 3/4;" loading="lazy" decoding="async" width="600" height="700">
                                 <div class="card-body">
                                     <div class="d-flex flex-column gap-2 h-100 w-100 text-white justify-content-end">
                                         <div class="social-container bg-accent-color-2 p-3 w-max-content column mb-xl-0 mb-3"
@@ -1192,7 +1192,7 @@
             </div>
         </div>
 
-        <div class="section bg-attach-cover" style="background-image: url(image/bg_price.png);">
+        <div class="section bg-attach-cover" data-bg="image/bg_price.webp">
             <!-- Section Pricing -->
             <div class="r-container d-flex flex-column gap-5" style="padding-bottom: 6em;">
                 <div
@@ -1539,7 +1539,7 @@
                                 style="z-index: 2; margin-left: 2rem; margin-top: 2rem;">
                                 <span class="accent-color-primary">Coding Tips</span>
                             </div>
-                            <img src="image/dummy-img-900x600.jpg" alt="" class="img-fluid rounded-4" style="aspect-ratio: 5/3;">
+                            <img src="image/dummy-img-900x600.jpg" alt="" class="img-fluid rounded-4" style="aspect-ratio: 5/3;" loading="lazy" decoding="async" width="900" height="600">
                             <a href="single_blog.html">
                                 <div class="d-flex flex-column gap-2">
                                     <p>January 17, 2025</p>
@@ -1559,7 +1559,7 @@
                                 <div class="row row-cols-xl-2 row-cols-1">
                                     <div class="col mb-3 col-xl-5">
                                         <img src="image/dummy-img-900x600.jpg" alt="" class="img-fluid rounded-4 h-100"
-                                            style="aspect-ratio: 5/3;">
+                                            style="aspect-ratio: 5/3;" loading="lazy" decoding="async" width="900" height="600">
                                     </div>
                                     <div class="col mb-3 col-xl-7">
                                         <a href="single_blog.html">
@@ -1579,7 +1579,7 @@
                                 <div class="row row-cols-xl-2 row-cols-1">
                                     <div class="col mb-3 col-xl-5">
                                         <img src="image/dummy-img-900x600.jpg" alt="" class="img-fluid rounded-4 h-100"
-                                            style="aspect-ratio: 5/3;">
+                                            style="aspect-ratio: 5/3;" loading="lazy" decoding="async" width="900" height="600">
                                     </div>
                                     <div class="col mb-3 col-xl-7">
                                         <a href="single_blog.html">
@@ -1599,7 +1599,7 @@
                                 <div class="row row-cols-xl-2 row-cols-1">
                                     <div class="col mb-3 col-xl-5">
                                         <img src="image/dummy-img-900x600.jpg" alt="" class="img-fluid rounded-4 h-100"
-                                            style="aspect-ratio: 5/3;">
+                                            style="aspect-ratio: 5/3;" loading="lazy" decoding="async" width="900" height="600">
                                     </div>
                                     <div class="col mb-3 col-xl-7">
                                         <a href="single_blog.html">
@@ -1623,7 +1623,7 @@
     </main>
 
     <footer>
-        <div class="section py-5 bg-attach-cover" style="background-image: url(image/bg_footer.png);">
+        <div class="section py-5 bg-attach-cover" data-bg="image/bg_footer.webp">
             <div class="d-flex flex-column gap-3 bg-accent text-white" style="padding: 53px; border-radius: 88px;">
                 <div class="row row-cols-xl-2 row-cols-1">
                     <div class="col col-xl-7 mb-3">
@@ -1696,13 +1696,13 @@
                                 </div>
                             </div>
                             <div class="floating-footer">
-                                <img src="image/img_footer.png" class="img-fluid" alt="">
+                                <img src="image/img_footer.webp" class="img-fluid" alt="" loading="lazy" decoding="async" width="1334" height="1308">
                             </div>
                         </div>
                     </div>
                     <div class="col col-xl-5 mb-3">
                         <div class="d-flex flex-column gap-5">
-                            <img src="image/logo.png" alt="" class="img-fluid" width="350" style="align-self: end;">
+                            <img src="image/logo.png" alt="" class="img-fluid" loading="lazy" decoding="async" width="350" style="align-self: end;">
                             <div class="d-flex flex-column gap-4 p-5 bg-accent shadow-accent me-xl-5">
                                 <h4>Already a Ninja? Questions About Access?</h4>
                                 <div class="toast-container position-fixed bottom-0 end-0 p-3">
@@ -1797,16 +1797,17 @@
 
 
     <!-- Scripts -->
-    <script src="js/vendor/jquery.min.js"></script>
-    <script src="js/vendor/bootstrap.bundle.min.js"></script>
-    <script src="js/vendor/swiper-bundle.min.js"></script>
-    <script src="js/script.js"></script>
-    <script src="js/swiper-script.js"></script>
-    <script src="js/submit-form.js"></script>
-    <script src="js/vendor/isotope.pkgd.min.js"></script>
-    <script src="js/video_embedded.js"></script>
-    <script src="js/vendor/fslightbox.js"></script>
-    <script
+    <script defer src="js/lazy-bg.js"></script>
+    <script defer src="js/vendor/jquery.min.js"></script>
+    <script defer src="js/vendor/bootstrap.bundle.min.js"></script>
+    <script defer src="js/vendor/swiper-bundle.min.js"></script>
+    <script defer src="js/script.js"></script>
+    <script defer src="js/swiper-script.js"></script>
+    <script defer src="js/submit-form.js"></script>
+    <script defer src="js/vendor/isotope.pkgd.min.js"></script>
+    <script defer src="js/video_embedded.js"></script>
+    <script defer src="js/vendor/fslightbox.js"></script>
+    <script defer
         src="https://cdn.jsdelivr.net/gh/shishirraven/animate-on-scroll@v1.0/oyethemes_onscroll_animation.js"></script>
 </body>
 
